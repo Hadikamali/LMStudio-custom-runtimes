@@ -1,18 +1,21 @@
-# Documentation
+# راهنماهای نصب و دانلود
 
-Setup instructions and download guidance for this custom runtime bundle.
+## این بخش چیست؟
 
-## Contents
+این پوشه اطلاعات مربوط به کل پروژه را نگه می‌دارد؛ توضیح نقش هر موتور در README همان پوشه است و مراحل مشترک نصب و دریافت بسته اینجا قرار دارند.
 
-| File or directory | Purpose |
-| --- | --- |
-| `INSTALL.md` | Detailed installation steps, memory limits, removal and validation status. |
-| `DOWNLOADS.md` | Release asset selection and integrity check. |
+## در پروژه چه کاری انجام می‌دهد؟
 
-## Get the complete files
+INSTALL.md پیش‌نیازها، انتخاب مدل، محدودیت حافظه و حذف نصب را توضیح می‌دهد. DOWNLOADS.md مشخص می‌کند کدام فایل Release باید دانلود شود و چگونه checksum آن بررسی شود.
 
-[Download complete project ZIP](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/download/v1.0.0-full/LMStudio-custom-runtimes-complete.zip) · [Release details](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/tag/v1.0.0-full)
+## با دانلود بسته چه فایل‌هایی دریافت می‌کنید؟
 
-Extract the ZIP and open `docs/` to obtain the matching files. The Git repository keeps editable sources and documentation; bundled binaries, dependencies and distribution archives are supplied through Releases. GitHub’s automatic **Source code (zip)** is not the complete runtime bundle.
+راهنماهای موجود در زمان بسته‌بندی داخل ZIP کامل قرار دارند، اما نسخهٔ آنلاین این مخزن ممکن است اصلاحات جدیدتری داشته باشد. خود مستندات موتور یا مدل اجرایی اضافه نمی‌کنند.
 
-[Project overview](../README.md) · [Installation](../docs/INSTALL.md)
+فایل‌های کامل این بخش را از [دانلود ZIP کامل پروژه](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/download/v1.0.0-full/LMStudio-custom-runtimes-complete.zip) دریافت کنید. بعد از استخراج، پوشهٔ `docs/` را باز کنید. [صفحهٔ Release و جزئیات نسخه](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/tag/v1.0.0-full).
+
+## چگونه از این بخش استفاده کنیم؟
+
+برای شروع نصب، INSTALL.md را بخوانید؛ برای اطمینان از کامل بودن دانلود، دستور Get-FileHash در DOWNLOADS.md را اجرا کنید.
+
+[برگشت به معرفی پروژه](../README.md) · [راهنمای نصب](../docs/INSTALL.md)

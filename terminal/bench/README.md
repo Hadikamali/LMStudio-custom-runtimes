@@ -1,13 +1,13 @@
-# bench
+# بنچمارک و ورودی‌های مقایسه
 
-This directory is part of `terminal`. See the [parent folder guide](../README.md) for its role in the runtime bundle.
+## نقش این پوشه در پروژه
 
-## Contents
+این بخش داده‌ها و ابزارهای بنچمارک همراه سرور را نگه می‌دارد تا اجرای مدل با ورودی‌های مشخص بررسی شود. وجود آن در پروژه برای توسعه و مقایسهٔ رفتار مفید است، اما به معنی انجام بنچمارک روی سیستم کاربر یا تأیید عملکرد GPU توسط این پروژه نیست.
 
-Supporting source, data or runtime assets for the parent component.
+## بستهٔ دانلودشده چه چیزی به این بخش اضافه می‌کند؟
 
-## Full bundle
+منابع و داده‌های موجود در bench، از جمله مجموعه‌های prompt، manifest و درخواست‌های نمونه را دریافت می‌کنید. برای اجرای بنچمارک، ابتدا مدل و سرور قابل‌اجرا لازم است.
 
-[Download the complete project ZIP](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/download/v1.0.0-full/LMStudio-custom-runtimes-complete.zip) and extract `terminal/bench/`.
+برای دریافت، [ZIP کامل پروژه](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/download/v1.0.0-full/LMStudio-custom-runtimes-complete.zip) را استخراج و مسیر `terminal/bench/` را باز کنید. ساختار پوشه‌ها را حفظ کنید تا مسیرهای نسبی منابع و داده‌ها به هم نخورد.
 
-[Release details](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/tag/v1.0.0-full)
+[توضیح بخش والد](../README.md)

@@ -1,13 +1,13 @@
-# profiles
+# پروفایل expert مدل
 
-This directory is part of `polystrata`. See the [parent folder guide](../README.md) for its role in the runtime bundle.
+## نقش این پوشه در پروژه
 
-## Contents
+فایل qwen4exp-40x256.prof از طریق گزینهٔ --expert-profile در polystrata-base.json به موتور داده می‌شود. این پوشه بخشی از تنظیم اجرای مدل است و مدل GGUF یا توکنایزر را جایگزین نمی‌کند.
 
-- `qwen4exp-40x256.prof`
+## بستهٔ دانلودشده چه چیزی به این بخش اضافه می‌کند؟
 
-## Full bundle
+همان فایل پروفایل qwen4exp-40x256.prof همراه با موتور در بسته موجود است. نصب‌کننده مسیر آن را برای محل نصب اصلاح می‌کند. پروفایل را بدون بررسی سازگاری به مدل دیگری تعمیم ندهید.
 
-[Download the complete project ZIP](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/download/v1.0.0-full/LMStudio-custom-runtimes-complete.zip) and extract `polystrata/profiles/`.
+برای دریافت، [ZIP کامل پروژه](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/download/v1.0.0-full/LMStudio-custom-runtimes-complete.zip) را استخراج و مسیر `polystrata/profiles/` را باز کنید. ساختار پوشه‌ها را حفظ کنید تا مسیرهای نسبی منابع و داده‌ها به هم نخورد.
 
-[Release details](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/tag/v1.0.0-full)
+[توضیح بخش والد](../README.md)

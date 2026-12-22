@@ -1,17 +1,21 @@
-# Complete project download
+# راهنمای دریافت نسخهٔ کامل پروژه
 
-The full native bundle is distributed as a Release asset rather than split ZIP files in Git history.
+## این بخش چیست؟
 
-## Contents
+این پوشه مسیر دانلود همهٔ اجزایی را توضیح می‌دهد که در کنار سورس برای نصب لازم‌اند. مخزن Git برای مطالعه و ویرایش کد است؛ بستهٔ Release نسخهٔ قابل‌استخراجِ کل فایل‌های توزیع‌شده است.
 
-| File or directory | Purpose |
-| --- | --- |
-| `LMStudio-custom-runtimes-complete.zip` | One complete ZIP on the Releases page; no LFS or split-file assembly required. |
+## در پروژه چه کاری انجام می‌دهد؟
 
-## Get the complete files
+نصب‌کننده و موتورهای بومی از Release دریافت می‌شوند و سورس‌ها و READMEهای این مخزن برای فهم ساختار و نگهداری پروژه استفاده می‌شوند. تغییر مستندات مخزن، محتوای ZIP منتشرشده را خودکار تغییر نمی‌دهد.
 
-[Download complete project ZIP](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/download/v1.0.0-full/LMStudio-custom-runtimes-complete.zip) · [Release details](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/tag/v1.0.0-full)
+## با دانلود بسته چه فایل‌هایی دریافت می‌کنید؟
 
-Extract the ZIP and open `full-project/` to obtain the matching files. The Git repository keeps editable sources and documentation; bundled binaries, dependencies and distribution archives are supplied through Releases. GitHub’s automatic **Source code (zip)** is not the complete runtime bundle.
+فایل `LMStudio-custom-runtimes-complete.zip` با حجم 832,166,036 بایت؛ شامل app folder، موتورهای prism/lingloop/polystrata، توکنایزر، وابستگی‌ها، منابع و فایل‌های تنظیمات. وزن مدل‌های GGUF و برنامهٔ LM Studio در آن قرار ندارند.
 
-[Project overview](../README.md) · [Installation](../docs/INSTALL.md)
+فایل‌های کامل این بخش را از [دانلود ZIP کامل پروژه](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/download/v1.0.0-full/LMStudio-custom-runtimes-complete.zip) دریافت کنید. بعد از استخراج، پوشهٔ `full-project/` را باز کنید. [صفحهٔ Release و جزئیات نسخه](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/tag/v1.0.0-full).
+
+## چگونه از این بخش استفاده کنیم؟
+
+فایل ZIP را از بخش Assets بگیرید و یک‌جا استخراج کنید. به LFS یا اتصال فایل‌های تکه‌شده نیازی نیست. فایل خودکار Source code (zip) گیت‌هاب فقط محتویات tracked مخزن را دارد و جای این بسته را نمی‌گیرد.
+
+[برگشت به معرفی پروژه](../README.md) · [راهنمای نصب](../docs/INSTALL.md)

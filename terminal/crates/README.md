@@ -1,13 +1,13 @@
-# crates
+# ابزارهای کمکی Rust
 
-This directory is part of `terminal`. See the [parent folder guide](../README.md) for its role in the runtime bundle.
+## نقش این پوشه در پروژه
 
-## Contents
+این بخش کد ابزار Rust با نام strata-gguf-preflight را دارد. preflight به بررسی فایل GGUF پیش از ورود به اجرای اصلی مربوط است. این کد از سرور Python و موتور C++ جدا نگهداری می‌شود.
 
-Supporting source, data or runtime assets for the parent component.
+## بستهٔ دانلودشده چه چیزی به این بخش اضافه می‌کند؟
 
-## Full bundle
+پوشهٔ منبع strata-gguf-preflight را دریافت می‌کنید. وجود سورس Rust به معنی آماده بودن فایل اجرایی آن برای همهٔ سیستم‌ها نیست؛ برای تغییر یا ساخت این ابزار باید فرایند build همان crate را دنبال کنید.
 
-[Download the complete project ZIP](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/download/v1.0.0-full/LMStudio-custom-runtimes-complete.zip) and extract `terminal/crates/`.
+برای دریافت، [ZIP کامل پروژه](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/download/v1.0.0-full/LMStudio-custom-runtimes-complete.zip) را استخراج و مسیر `terminal/crates/` را باز کنید. ساختار پوشه‌ها را حفظ کنید تا مسیرهای نسبی منابع و داده‌ها به هم نخورد.
 
-[Release details](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/tag/v1.0.0-full)
+[توضیح بخش والد](../README.md)

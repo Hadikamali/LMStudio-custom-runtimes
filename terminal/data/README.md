@@ -1,18 +1,13 @@
-# data
+# داده‌های کمکی کنترل و ارزیابی
 
-This directory is part of `terminal`. See the [parent folder guide](../README.md) for its role in the runtime bundle.
+## نقش این پوشه در پروژه
 
-## Contents
+این پوشه به جای کد API، داده‌های موردنیاز بخش‌های دیگر را نگه می‌دارد: اثرانگشت GGUF، فهرست تنظیمات، پروفایل‌های expert، واژگان draft و مجموعه‌های بررسی کیفیت. هر فایل توسط مصرف‌کنندهٔ مربوط به خودش خوانده می‌شود و همهٔ آن‌ها در مسیر Qwen4 این پروژه استفاده نمی‌شوند.
 
-- `expert-profile-glm-reap50.txt`
-- `expert-profile-glm.txt`
-- `expert-profile-inkling-mini.txt`
-- `gguf_fingerprints.json`
-- `hy4-sources.json`
-- `settings-register.json`
+## بستهٔ دانلودشده چه چیزی به این بخش اضافه می‌کند؟
 
-## Full bundle
+فایل‌هایی مانند gguf_fingerprints.json، settings-register.json، draft_vocab*.bin و expert-profile* به همراه زیرپوشه‌های داده را دریافت می‌کنید. فایل‌های bin دادهٔ کمکی‌اند و وزن کامل مدل نیستند.
 
-[Download the complete project ZIP](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/download/v1.0.0-full/LMStudio-custom-runtimes-complete.zip) and extract `terminal/data/`.
+برای دریافت، [ZIP کامل پروژه](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/download/v1.0.0-full/LMStudio-custom-runtimes-complete.zip) را استخراج و مسیر `terminal/data/` را باز کنید. ساختار پوشه‌ها را حفظ کنید تا مسیرهای نسبی منابع و داده‌ها به هم نخورد.
 
-[Release details](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/tag/v1.0.0-full)
+[توضیح بخش والد](../README.md)

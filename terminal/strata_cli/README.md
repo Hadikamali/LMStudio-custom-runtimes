@@ -1,20 +1,13 @@
-# strata_cli
+# منطق رابط خط فرمان
 
-This directory is part of `terminal`. See the [parent folder guide](../README.md) for its role in the runtime bundle.
+## نقش این پوشه در پروژه
 
-## Contents
+این پوشه ماژول‌های CLI توزیع‌شده همراه PolyStrata را نگه می‌دارد. نقش آن پشتیبانی از فرمان‌های متنی و جریان‌های کار مدیریتی است؛ مسیر اتصال LM Studio مستقیماً serve.server را اجرا می‌کند و به کاربر نیازی برای ورود دستی به CLI نمی‌دهد.
 
-- `bench.py`
-- `bench_facts.py`
-- `bench_standard.py`
-- `cli.py`
-- `client.py`
-- `completion.py`
-- `connections.py`
-- `consoleinfo.py`
+## بستهٔ دانلودشده چه چیزی به این بخش اضافه می‌کند؟
 
-## Full bundle
+منابع همین ماژول‌های خط فرمان را دریافت می‌کنید. برای استفادهٔ دستی، از entry pointها و configهای آمادهٔ terminal استفاده کنید؛ اجرای تصادفی ماژول‌های داخلی جای نصب مدل را نمی‌گیرد.
 
-[Download the complete project ZIP](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/download/v1.0.0-full/LMStudio-custom-runtimes-complete.zip) and extract `terminal/strata_cli/`.
+برای دریافت، [ZIP کامل پروژه](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/download/v1.0.0-full/LMStudio-custom-runtimes-complete.zip) را استخراج و مسیر `terminal/strata_cli/` را باز کنید. ساختار پوشه‌ها را حفظ کنید تا مسیرهای نسبی منابع و داده‌ها به هم نخورد.
 
-[Release details](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/tag/v1.0.0-full)
+[توضیح بخش والد](../README.md)

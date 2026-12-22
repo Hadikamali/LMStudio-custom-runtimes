@@ -1,14 +1,13 @@
-# bin
+# فرمان‌های میان‌بر ترمینال
 
-This directory is part of `terminal`. See the [parent folder guide](../README.md) for its role in the runtime bundle.
+## نقش این پوشه در پروژه
 
-## Contents
+فایل‌های strata و strata.cmd ورودی‌های خط فرمانِ همراه این بسته‌اند؛ نسخهٔ cmd برای محیط ویندوز و فایل بدون پسوند برای شل در نظر گرفته شده است. این‌ها را از موتور محاسباتی strata-poly.exe تفکیک کنید: این پوشه محل launcherهای CLI است.
 
-- `strata`
-- `strata.cmd`
+## بستهٔ دانلودشده چه چیزی به این بخش اضافه می‌کند؟
 
-## Full bundle
+دو entry point با نام strata و strata.cmd دریافت می‌کنید. برای استفاده، محیط Python و مسیرهای همان بسته باید آماده باشند؛ نصب‌کنندهٔ LM Studio برای اجرای مدل مستقیماً از این فرمان‌های میان‌بر استفاده نمی‌کند.
 
-[Download the complete project ZIP](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/download/v1.0.0-full/LMStudio-custom-runtimes-complete.zip) and extract `terminal/bin/`.
+برای دریافت، [ZIP کامل پروژه](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/download/v1.0.0-full/LMStudio-custom-runtimes-complete.zip) را استخراج و مسیر `terminal/bin/` را باز کنید. ساختار پوشه‌ها را حفظ کنید تا مسیرهای نسبی منابع و داده‌ها به هم نخورد.
 
-[Release details](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/tag/v1.0.0-full)
+[توضیح بخش والد](../README.md)

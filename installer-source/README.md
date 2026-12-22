@@ -1,20 +1,21 @@
-# Installer source
+# کد ساخت و رفتار نصب‌کننده
 
-Source for the Windows setup wizard and the scripts that stage and package its payload.
+## این بخش چیست؟
 
-## Contents
+این پوشه برای توسعه‌دهنده‌ای است که می‌خواهد ببیند EXE چه می‌کند یا نصب‌کننده را دوباره بسازد. برنامهٔ گرافیکی و مرحلهٔ تنظیم backend در فایل‌های جداگانه پیاده‌سازی شده‌اند.
 
-| File or directory | Purpose |
-| --- | --- |
-| `Setup.cs` | Windows Forms interface and payload extraction. |
-| `setup.py` | Dependency checks, configuration and runtime registration. |
-| `build.py / embed.py / pack.py` | Payload staging, private Python setup and archive packaging. |
-| `BUILD-NOTES.md` | Build commands and required inputs; original paths may need adjustment. |
+## در پروژه چه کاری انجام می‌دهد؟
 
-## Get the complete files
+Setup.cs رابط Windows Forms و استخراج payload را انجام می‌دهد؛ setup.py مسیرها و وابستگی‌ها را بررسی و backend را ابتدا در پوشهٔ موقت ثبت می‌کند. build.py فایل‌های bundle را جمع می‌کند، embed.py Python خصوصی را آماده می‌کند و pack.py آرشیوی را می‌سازد که داخل EXE قرار می‌گیرد.
 
-[Download complete project ZIP](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/download/v1.0.0-full/LMStudio-custom-runtimes-complete.zip) · [Release details](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/tag/v1.0.0-full)
+## با دانلود بسته چه فایل‌هایی دریافت می‌کنید؟
 
-Extract the ZIP and open `installer-source/` to obtain the matching files. The Git repository keeps editable sources and documentation; bundled binaries, dependencies and distribution archives are supplied through Releases. GitHub’s automatic **Source code (zip)** is not the complete runtime bundle.
+فایل‌های `Setup.cs`، `setup.py`، `build.py`، `embed.py`، `pack.py` و `BUILD-NOTES.md`. موتورهای اصلی ورودیِ build هستند و باید از پوشه‌های دیگر بستهٔ کامل تهیه شوند.
 
-[Project overview](../README.md) · [Installation](../docs/INSTALL.md)
+فایل‌های کامل این بخش را از [دانلود ZIP کامل پروژه](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/download/v1.0.0-full/LMStudio-custom-runtimes-complete.zip) دریافت کنید. بعد از استخراج، پوشهٔ `installer-source/` را باز کنید. [صفحهٔ Release و جزئیات نسخه](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/tag/v1.0.0-full).
+
+## چگونه از این بخش استفاده کنیم؟
+
+ابتدا BUILD-NOTES.md را بخوانید. مسیرهای قدیمی داخل اسکریپت‌های build باید با محیط ساخت شما تطبیق داده شوند؛ این پوشه به‌تنهایی یک build قابل‌حمل و بدون ورودی خارجی نیست.
+
+[برگشت به معرفی پروژه](../README.md) · [راهنمای نصب](../docs/INSTALL.md)

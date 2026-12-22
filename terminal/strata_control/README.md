@@ -1,20 +1,13 @@
-# strata_control
+# مدیریت مدل و محیط اجرا
 
-This directory is part of `terminal`. See the [parent folder guide](../README.md) for its role in the runtime bundle.
+## نقش این پوشه در پروژه
 
-## Contents
+این ماژول‌ها کارهایی مانند یافتن config و مدل، بررسی GPU و حافظه، آماده‌سازی فرایند، کنترل تنظیمات و چرخهٔ به‌روزرسانی را جدا از رابط چت نگه می‌دارند. برای مثال sysinfo.py به اطلاعات سیستم، profiles.py به پروفایل‌ها و runtime.py به اجرای runtime مربوط است.
 
-- `acquisition.py`
-- `amd_four_card.py`
-- `arg_layers.py`
-- `atomic.py`
-- `autotune.py`
-- `benchmarking.py`
-- `calibration.py`
-- `calibration_jobs.py`
+## بستهٔ دانلودشده چه چیزی به این بخش اضافه می‌کند؟
 
-## Full bundle
+ماژول‌های Python مدیریت و داده‌های همراه مانند update_keys.json در بسته هستند. این پوشه ابزار مدیریتی است؛ هیچ تضمینی نمی‌دهد همهٔ backendهای upstream با اتصال سفارشی Qwen4 این پروژه فعال باشند.
 
-[Download the complete project ZIP](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/download/v1.0.0-full/LMStudio-custom-runtimes-complete.zip) and extract `terminal/strata_control/`.
+برای دریافت، [ZIP کامل پروژه](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/download/v1.0.0-full/LMStudio-custom-runtimes-complete.zip) را استخراج و مسیر `terminal/strata_control/` را باز کنید. ساختار پوشه‌ها را حفظ کنید تا مسیرهای نسبی منابع و داده‌ها به هم نخورد.
 
-[Release details](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/tag/v1.0.0-full)
+[توضیح بخش والد](../README.md)

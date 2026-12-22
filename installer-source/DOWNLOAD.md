@@ -1,7 +1,9 @@
-# Download files for `installer-source`
+# دریافت فایل‌های `installer-source`
 
-See the [folder guide](README.md) for contents and usage.
+ابتدا [نقش این بخش و فایل‌های همراه آن](README.md) را بخوانید.
 
-[Complete ZIP](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/download/v1.0.0-full/LMStudio-custom-runtimes-complete.zip) · [Release details](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/tag/v1.0.0-full)
+فایل‌های `Setup.cs`، `setup.py`، `build.py`، `embed.py`، `pack.py` و `BUILD-NOTES.md`. موتورهای اصلی ورودیِ build هستند و باید از پوشه‌های دیگر بستهٔ کامل تهیه شوند.
 
-Extract `installer-source/` from the complete ZIP. Large binaries and packaged dependencies are distributed there; no Git LFS is needed.
+[دانلود ZIP کامل](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/download/v1.0.0-full/LMStudio-custom-runtimes-complete.zip) · [Release](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/tag/v1.0.0-full)
+
+بعد از استخراج، فایل‌های همین بخش در `installer-source/` هستند.

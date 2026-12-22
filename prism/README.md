@@ -1,19 +1,21 @@
-# Prism engine bundle
+# موتور Prism برای مسیر Bonsai
 
-The supplied llama.cpp-derived engine bundle used by the Bonsai route in router.py.
+## این بخش چیست؟
 
-## Contents
+این پوشه مجموعهٔ باینری‌های موتور مبتنی بر llama.cpp را در خود دارد که در تنظیمات این پروژه برای مسیر Bonsai استفاده می‌شود.
 
-| File or directory | Purpose |
-| --- | --- |
-| `llama-server.exe` | Native server entry point. |
-| `ggml-*.dll / llama*.dll` | Engine and compute libraries. |
-| `llama-*.exe` | Bundled command-line utilities. |
+## در پروژه چه کاری انجام می‌دهد؟
 
-## Get the complete files
+در install.py کلید bonsai به prism/llama-server.exe اشاره می‌کند. router.py با انتخاب مسیر bonsai، DLLهای موتور و کتابخانه‌های vendor CUDA 12 را در PATH فرایند قرار می‌دهد و سرور را اجرا می‌کند. گزینه‌های ورودی نیز با --help همین نسخه تطبیق داده می‌شوند.
 
-[Download complete project ZIP](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/download/v1.0.0-full/LMStudio-custom-runtimes-complete.zip) · [Release details](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/tag/v1.0.0-full)
+## با دانلود بسته چه فایل‌هایی دریافت می‌کنید؟
 
-Extract the ZIP and open `prism/` to obtain the matching files. The Git repository keeps editable sources and documentation; bundled binaries, dependencies and distribution archives are supplied through Releases. GitHub’s automatic **Source code (zip)** is not the complete runtime bundle.
+سرور `llama-server.exe`، کتابخانه‌هایی مانند `ggml-cuda.dll` و `llama.dll`، و ابزارهای همراه مانند `llama-cli.exe` و `llama-quantize.exe`. همهٔ این ابزارها برای اجرای مسیر سرور فراخوانی نمی‌شوند؛ بخشی از bundle همراه‌اند.
 
-[Project overview](../README.md) · [Installation](../docs/INSTALL.md)
+فایل‌های کامل این بخش را از [دانلود ZIP کامل پروژه](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/download/v1.0.0-full/LMStudio-custom-runtimes-complete.zip) دریافت کنید. بعد از استخراج، پوشهٔ `prism/` را باز کنید. [صفحهٔ Release و جزئیات نسخه](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/tag/v1.0.0-full).
+
+## چگونه از این بخش استفاده کنیم؟
+
+موتور و DLLهای وابسته را کنار هم نگه دارید. برای مسیر Bonsai از تنظیمات نصب اصلی استفاده کنید؛ عوض کردن تنها llama-server.exe ممکن است سازگاری نسخه‌های DLL را به هم بزند.
+
+[برگشت به معرفی پروژه](../README.md) · [راهنمای نصب](../docs/INSTALL.md)

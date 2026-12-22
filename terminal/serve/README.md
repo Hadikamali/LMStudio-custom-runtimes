@@ -1,20 +1,13 @@
-# serve
+# سرور API و اتصال به موتور
 
-This directory is part of `terminal`. See the [parent folder guide](../README.md) for its role in the runtime bundle.
+## نقش این پوشه در پروژه
 
-## Contents
+serve.server ورودی HTTP را می‌پذیرد، تنظیمات مدل را بارگذاری می‌کند و درخواست تولید را به backend موتور می‌رساند. router.py در این پروژه آن را با --engine strata و config مخصوص اجرای جاری راه‌اندازی می‌کند. پس از آن router سازگاری پاسخ‌های /props و /health با LM Studio را فراهم می‌کند.
 
-- `appendlog.py`
-- `cache_drop.py`
-- `chat_golden.json`
-- `chat_template.jinja`
-- `commit_limit.py`
-- `cpu_affinity.py`
-- `expert_heat.py`
-- `frontend.py`
+## بستهٔ دانلودشده چه چیزی به این بخش اضافه می‌کند؟
 
-## Full bundle
+کد server.py، ماژول‌های adapter و سرویس، قالب گفت‌وگو و فایل‌های کمکی را دریافت می‌کنید. این بخش به فایل‌های موتور polystrata و بسته‌های site-packages وابسته است و به‌تنهایی یک مدل آمادهٔ اجرا نیست.
 
-[Download the complete project ZIP](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/download/v1.0.0-full/LMStudio-custom-runtimes-complete.zip) and extract `terminal/serve/`.
+برای دریافت، [ZIP کامل پروژه](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/download/v1.0.0-full/LMStudio-custom-runtimes-complete.zip) را استخراج و مسیر `terminal/serve/` را باز کنید. ساختار پوشه‌ها را حفظ کنید تا مسیرهای نسبی منابع و داده‌ها به هم نخورد.
 
-[Release details](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/tag/v1.0.0-full)
+[توضیح بخش والد](../README.md)

@@ -1,13 +1,13 @@
-# ref
+# کد مرجع توسعه
 
-This directory is part of `terminal`. See the [parent folder guide](../README.md) for its role in the runtime bundle.
+## نقش این پوشه در پروژه
 
-## Contents
+این بخش فایل load.py و زیرپوشهٔ tqp را نگه می‌دارد. این‌ها منابع مرجع و کمکی توزیع‌شده همراه terminal هستند؛ این پوشه entry point انتخاب‌شده توسط router.py برای سرویس‌دهی نیست.
 
-- `load.py`
+## بستهٔ دانلودشده چه چیزی به این بخش اضافه می‌کند؟
 
-## Full bundle
+همین فایل‌های مرجع از بستهٔ کامل قابل دریافت‌اند. آن‌ها را برای مطالعه و توسعه بررسی کنید؛ اجرای مستقیمشان نباید با راه‌اندازی مدل از طریق نصب‌کننده اشتباه گرفته شود.
 
-[Download the complete project ZIP](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/download/v1.0.0-full/LMStudio-custom-runtimes-complete.zip) and extract `terminal/ref/`.
+برای دریافت، [ZIP کامل پروژه](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/download/v1.0.0-full/LMStudio-custom-runtimes-complete.zip) را استخراج و مسیر `terminal/ref/` را باز کنید. ساختار پوشه‌ها را حفظ کنید تا مسیرهای نسبی منابع و داده‌ها به هم نخورد.
 
-[Release details](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/tag/v1.0.0-full)
+[توضیح بخش والد](../README.md)

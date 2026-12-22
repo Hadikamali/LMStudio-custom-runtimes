@@ -1,20 +1,21 @@
-# PolyStrata Python server and tools
+# لایهٔ سرور و مدیریت PolyStrata
 
-The supplied Python server layer used by the custom adapter, together with upstream CLI, integration, benchmark and development utilities.
+## این بخش چیست؟
 
-## Contents
+این پوشه ارتباط میان درخواست‌های متنی، توکنایزر و موتور بومی را مدیریت می‌کند. نام terminal به معنی صرفاً یک پنجرهٔ ترمینال نیست؛ کد API و مدیریت مدل هم اینجاست.
 
-| File or directory | Purpose |
-| --- | --- |
-| `serve/` | HTTP API and engine adapters. |
-| `strata_cli/ / strata_control/` | Command-line and model-control modules. |
-| `tools/ / bench/` | Development tools and benchmark assets. |
-| `requirements*.txt` | Dependency specifications from the supplied source snapshot. |
+## در پروژه چه کاری انجام می‌دهد؟
 
-## Get the complete files
+router.py دستور python -m serve.server --engine strata را با config تولیدشده اجرا می‌کند. سرور به موتور strata متصل می‌شود و router پاسخ‌های /health و /props را برای انتظار LM Studio سازگار می‌کند. ارتباط این دو فرایند روی آدرس loopback انجام می‌شود.
 
-[Download complete project ZIP](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/download/v1.0.0-full/LMStudio-custom-runtimes-complete.zip) · [Release details](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/tag/v1.0.0-full)
+## با دانلود بسته چه فایل‌هایی دریافت می‌کنید؟
 
-Extract the ZIP and open `terminal/` to obtain the matching files. The Git repository keeps editable sources and documentation; bundled binaries, dependencies and distribution archives are supplied through Releases. GitHub’s automatic **Source code (zip)** is not the complete runtime bundle.
+کد `serve/` برای API، `strata_control/` برای مدیریت اجرا و تنظیمات، `strata_cli/` و polystrata.py برای ابزارهای خط فرمان، و پوشه‌های bench، data، tools و integrations. داده‌های باینریِ همراه در ZIP کامل موجودند.
 
-[Project overview](../README.md) · [Installation](../docs/INSTALL.md)
+فایل‌های کامل این بخش را از [دانلود ZIP کامل پروژه](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/download/v1.0.0-full/LMStudio-custom-runtimes-complete.zip) دریافت کنید. بعد از استخراج، پوشهٔ `terminal/` را باز کنید. [صفحهٔ Release و جزئیات نسخه](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/tag/v1.0.0-full).
+
+## چگونه از این بخش استفاده کنیم؟
+
+برای مسیر نصب LM Studio این کدها را کنار موتور و site-packages نگه دارید. اجرای مستقیم polystrata.py نیازمند config و محیط آمادهٔ همان مدل است؛ داشتن این پوشه به‌تنهایی مدل نصب‌شده ایجاد نمی‌کند.
+
+[برگشت به معرفی پروژه](../README.md) · [راهنمای نصب](../docs/INSTALL.md)

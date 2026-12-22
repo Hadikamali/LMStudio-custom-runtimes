@@ -1,20 +1,13 @@
-# tools
+# ابزارهای توسعه و بررسی موتور
 
-This directory is part of `terminal`. See the [parent folder guide](../README.md) for its role in the runtime bundle.
+## نقش این پوشه در پروژه
 
-## Contents
+این پوشه مجموعه‌ای از اسکریپت‌ها و منابع کمکی برای آزمون، عیب‌یابی، آماده‌سازی داده و بررسی قابلیت‌های موتور است. برخی ابزارها به مدل‌ها، کامپایلر یا محیط خاص خود نیاز دارند. مسیر معمول LM Studio از router به serve.server می‌رود و همهٔ ابزارهای این پوشه را اجرا نمی‌کند.
 
-- `ab_engine.py`
-- `agent_turns_bench.py`
-- `batch_interleave_test.py`
-- `batch_slot_park_test.py`
-- `batch_test.py`
-- `bench_eviction.py`
-- `build_standard_corpus.py`
-- `calibrate.py`
+## بستهٔ دانلودشده چه چیزی به این بخش اضافه می‌کند؟
 
-## Full bundle
+اسکریپت‌ها، منابع C/C++/CUDA، ابزارهای vision و webtest و داده‌های آزمایشی توزیع‌شده را دریافت می‌کنید. این مجموعه را به‌عنوان ابزار توسعه استفاده کنید؛ نصب بودن این فایل‌ها به‌تنهایی فعال بودن همهٔ قابلیت‌ها در adapter را نشان نمی‌دهد.
 
-[Download the complete project ZIP](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/download/v1.0.0-full/LMStudio-custom-runtimes-complete.zip) and extract `terminal/tools/`.
+برای دریافت، [ZIP کامل پروژه](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/download/v1.0.0-full/LMStudio-custom-runtimes-complete.zip) را استخراج و مسیر `terminal/tools/` را باز کنید. ساختار پوشه‌ها را حفظ کنید تا مسیرهای نسبی منابع و داده‌ها به هم نخورد.
 
-[Release details](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/tag/v1.0.0-full)
+[توضیح بخش والد](../README.md)

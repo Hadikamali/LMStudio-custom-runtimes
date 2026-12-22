@@ -1,7 +1,9 @@
-# Download files for `app folder`
+# دریافت فایل‌های `app folder`
 
-See the [folder guide](README.md) for contents and usage.
+ابتدا [نقش این بخش و فایل‌های همراه آن](README.md) را بخوانید.
 
-[Complete ZIP](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/download/v1.0.0-full/LMStudio-custom-runtimes-complete.zip) · [Release details](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/tag/v1.0.0-full)
+`PolyStrata-LMStudio-Setup.exe`، آرشیو `Installer-source.zip` از منابع نصب‌کننده و `SHA256.txt` برای بررسی EXE. خود EXE مستقل است؛ فایل ZIP منبع برای اجرای آن لازم نیست.
 
-Extract `app folder/` from the complete ZIP. Large binaries and packaged dependencies are distributed there; no Git LFS is needed.
+[دانلود ZIP کامل](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/download/v1.0.0-full/LMStudio-custom-runtimes-complete.zip) · [Release](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/tag/v1.0.0-full)
+
+بعد از استخراج، فایل‌های همین بخش در `app folder/` هستند.

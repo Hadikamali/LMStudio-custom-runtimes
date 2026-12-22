@@ -1,7 +1,9 @@
-# Download files for `terminal`
+# دریافت فایل‌های `terminal`
 
-See the [folder guide](README.md) for contents and usage.
+ابتدا [نقش این بخش و فایل‌های همراه آن](README.md) را بخوانید.
 
-[Complete ZIP](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/download/v1.0.0-full/LMStudio-custom-runtimes-complete.zip) · [Release details](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/tag/v1.0.0-full)
+کد `serve/` برای API، `strata_control/` برای مدیریت اجرا و تنظیمات، `strata_cli/` و polystrata.py برای ابزارهای خط فرمان، و پوشه‌های bench، data، tools و integrations. داده‌های باینریِ همراه در ZIP کامل موجودند.
 
-Extract `terminal/` from the complete ZIP. Large binaries and packaged dependencies are distributed there; no Git LFS is needed.
+[دانلود ZIP کامل](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/download/v1.0.0-full/LMStudio-custom-runtimes-complete.zip) · [Release](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/tag/v1.0.0-full)
+
+بعد از استخراج، فایل‌های همین بخش در `terminal/` هستند.

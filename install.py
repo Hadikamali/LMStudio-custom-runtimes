@@ -25,6 +25,7 @@ p=dest/'polystrata-base.json';d=json.loads(p.read_text());d.update(exe=str(dest/
 # Python environment path is inherited by launcher and server subprocess.
 router=dest/'router.py';s=router.read_text(encoding='utf-8');s=s.replace("import sys, os, json, pathlib, subprocess, re, time, threading, socket, http.client", "import sys, os, json, pathlib, subprocess, re, time, threading, socket, http.client\nsys.path.insert(0, str(pathlib.Path(__file__).resolve().parent / 'site-packages'))\nos.environ['PYTHONPATH'] = str(pathlib.Path(__file__).resolve().parent / 'site-packages') + os.pathsep + os.environ.get('PYTHONPATH','')");s=s.replace("env['PYTHONPATH']=state['poly_terminal']", "env['PYTHONPATH']=state['poly_terminal']+os.pathsep+str(home/'site-packages')");router.write_text(s,encoding='utf-8')
 for template in (root/'templates').iterdir():
+ if not template.is_dir():continue
  target=back/template.name
  if target.exists():raise RuntimeError('Runtime already exists: '+str(target))
  shutil.copytree(base,target)

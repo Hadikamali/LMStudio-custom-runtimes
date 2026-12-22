@@ -1,19 +1,21 @@
-# LM Studio runtime templates
+# الگوهای معرفی ران‌تایم به LM Studio
 
-Manifest and display metadata for the custom automatic, Bonsai, LingLoop and PolyStrata runtime entries. The standalone installer registers only the PolyStrata entry; the original install.py handles the broader bundle.
+## این بخش چیست؟
 
-## Contents
+این پوشه موتور محاسباتی ندارد؛ اطلاعاتی دارد که به LM Studio می‌گوید یک ران‌تایم چه نامی دارد، با چه محیطی سازگار است و کدام فایل باید برای اجرای آن فراخوانی شود.
 
-| File or directory | Purpose |
-| --- | --- |
-| `backend-manifest.json` | Engine metadata, dependencies and compatibility requirements. |
-| `display-data.json` | Runtime name and description shown in LM Studio. |
-| `engine-protocol.json` | Executable and runtime protocol metadata. |
+## در پروژه چه کاری انجام می‌دهد؟
 
-## Get the complete files
+نصب‌کننده فایل‌های backend اصلی CUDA 12 را کپی می‌کند، metadata مربوط به حالت انتخاب‌شده را روی آن قرار می‌دهد و launcher.json و special-runtime.exe را اضافه می‌کند. Launcher.cs تنظیمات launcher.json را می‌خواند و router.py را در حالت auto، bonsai، lingloop یا polystrata اجرا می‌کند.
 
-[Download complete project ZIP](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/download/v1.0.0-full/LMStudio-custom-runtimes-complete.zip) · [Release details](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/tag/v1.0.0-full)
+## با دانلود بسته چه فایل‌هایی دریافت می‌کنید؟
 
-Extract the ZIP and open `templates/` to obtain the matching files. The Git repository keeps editable sources and documentation; bundled binaries, dependencies and distribution archives are supplied through Releases. GitHub’s automatic **Source code (zip)** is not the complete runtime bundle.
+چهار زیرپوشهٔ الگو، هرکدام با `backend-manifest.json`، `display-data.json` و `engine-protocol.json`. فایل‌های موتور و launcher.json نهایی هنگام نصب از منابع و مسیرهای واقعی ساخته می‌شوند.
 
-[Project overview](../README.md) · [Installation](../docs/INSTALL.md)
+فایل‌های کامل این بخش را از [دانلود ZIP کامل پروژه](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/download/v1.0.0-full/LMStudio-custom-runtimes-complete.zip) دریافت کنید. بعد از استخراج، پوشهٔ `templates/` را باز کنید. [صفحهٔ Release و جزئیات نسخه](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/tag/v1.0.0-full).
+
+## چگونه از این بخش استفاده کنیم؟
+
+فایل‌های الگو را به‌تنهایی به‌عنوان ران‌تایم آماده استفاده نکنید. از نصب‌کننده استفاده کنید؛ صرف تغییر displayName در JSON نیز موتور زیربنایی را تغییر نمی‌دهد.
+
+[برگشت به معرفی پروژه](../README.md) · [راهنمای نصب](../docs/INSTALL.md)
