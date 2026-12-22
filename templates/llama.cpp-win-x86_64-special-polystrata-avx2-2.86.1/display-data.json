@@ -1,0 +1,16 @@
+[
+  [
+    "en",
+    {
+      "langKey": "en",
+      "displayName": "PolyStrata - Qwen4 35B (CUDA 13)",
+      "description": "Custom isolated engine backend. Original stock runtimes remain available.",
+      "releaseNotes": [
+        {
+          "version": "2.86.1",
+          "releaseNotes": "Model-specific Windows engine protocol integration."
+        }
+      ]
+    }
+  ]
+]

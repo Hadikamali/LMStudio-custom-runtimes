@@ -1,0 +1,16 @@
+[
+  [
+    "en",
+    {
+      "langKey": "en",
+      "displayName": "LingLoop - WebBrain patched engine (CPU)",
+      "description": "Custom isolated engine backend. Original stock runtimes remain available.",
+      "releaseNotes": [
+        {
+          "version": "2.86.1",
+          "releaseNotes": "Model-specific Windows engine protocol integration."
+        }
+      ]
+    }
+  ]
+]

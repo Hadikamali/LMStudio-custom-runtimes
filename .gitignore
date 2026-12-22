@@ -1,0 +1,21 @@
+# Generated binaries, bundled dependencies and model assets
+*.exe
+*.dll
+*.pyd
+*.node
+*.zip
+*.rar
+*.7z
+*.gguf
+*.bin
+*.gz
+*.pyc
+__pycache__/
+site-packages/
+logs/
+.venv/
+.env
+.env.*
+engines.json
+launcher.json
+installation.json

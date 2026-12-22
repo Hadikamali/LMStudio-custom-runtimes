@@ -1,0 +1,33 @@
+{
+  "exe": "D:\\LM_Engines\\LMStudio-custom\\polystrata\\strata-poly.exe",
+  "args": [
+    "--threads",
+    "4",
+    "--vram-reserve-mib",
+    "1024",
+    "--kv",
+    "q8_0",
+    "--kv-resident",
+    "2048",
+    "--no-draft",
+    "--ple-direct",
+    "--ram-experts-mib",
+    "8192",
+    "--prompt-batch",
+    "128",
+    "--stage-mib",
+    "128",
+    "--expert-profile",
+    "D:\\LM_Engines\\LMStudio-custom\\polystrata\\profiles\\qwen4exp-40x256.prof"
+  ],
+  "cwd": "D:\\LM_Engines\\LMStudio-custom",
+  "tokenizer": "D:\\LM_Engines\\LMStudio-custom\\qwen4-pack\\tokenizer",
+  "arch": "qwen4exp",
+  "log": "D:\\LM_Engines\\LMStudio-custom\\logs\\poly-engine.log",
+  "lib_dirs": [
+    "C:\\Users\\Farzad\\.lmstudio\\extensions\\backends\\vendor\\win-llama-cuda13-vendor-v1"
+  ],
+  "gpu": 0,
+  "mtp": false,
+  "parallel": 1
+}

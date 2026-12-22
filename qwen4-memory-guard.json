@@ -1,0 +1,5 @@
+{
+  "minimum_free_before_load_gib": 12,
+  "maximum_process_tree_rss_gib": 18,
+  "minimum_system_available_gib": 4
+}
