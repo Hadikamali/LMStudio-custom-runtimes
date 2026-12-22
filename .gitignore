@@ -19,3 +19,5 @@ logs/
 engines.json
 launcher.json
 installation.json
+
+full-project/*.zip.*
