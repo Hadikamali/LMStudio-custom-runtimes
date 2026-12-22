@@ -1,13 +1,13 @@
-# اتصال به ابزارها و harnessها
+# External tool integrations
 
-## نقش این پوشه در پروژه
+## Role in this project
 
-این بخش کدهای یکپارچه‌سازی همراه PolyStrata، از جمله زیرپوشهٔ harness، را نگه می‌دارد. این اتصال‌ها برای ابزارهایی هستند که از بیرون با سرور یا اجرای مدل کار می‌کنند؛ adapter اختصاصی LM Studio این مخزن در router.py و Launcher.cs است.
+This directory contains integration code distributed with PolyStrata, including the harness subdirectory. These integrations connect external workflows to the server or model execution. The dedicated LM Studio adapter is implemented separately in router.py and Launcher.cs.
 
-## بستهٔ دانلودشده چه چیزی به این بخش اضافه می‌کند؟
+## What you get from the release
 
-منابع integrations/harness و فایل‌های همراه آن را دریافت می‌کنید. برای استفادهٔ معمول نصب‌کنندهٔ LM Studio نیازی به اجرای این مثال‌ها و ابزارها نیست.
+The release supplies integrations/harness and its companion sources. Running these development integrations is not required for the normal LM Studio installer workflow.
 
-برای دریافت، [ZIP کامل پروژه](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/download/v1.0.0-full/LMStudio-custom-runtimes-complete.zip) را استخراج و مسیر `terminal/integrations/` را باز کنید. ساختار پوشه‌ها را حفظ کنید تا مسیرهای نسبی منابع و داده‌ها به هم نخورد.
+[Download the complete ZIP](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/download/v1.0.0-full/LMStudio-custom-runtimes-complete.zip) and extract `terminal/integrations/`. Preserve the directory structure so relative source and data paths remain valid.
 
-[توضیح بخش والد](../README.md)
+[Parent component guide](../README.md) · [Release details](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/tag/v1.0.0-full)

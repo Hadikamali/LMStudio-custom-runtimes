@@ -1,21 +1,21 @@
-# نصب‌کنندهٔ آماده برای کاربر ویندوز
+# Ready-to-run Windows installer
 
-## این بخش چیست؟
+## What is this component?
 
-این پوشه نقطهٔ شروع نصب است. کاربر عادی برای راه‌اندازی اتصال PolyStrata لازم نیست کد C# را بسازد یا مسیرهای فایل JSON را دستی تغییر دهد؛ فایل EXE این کارها را در قالب یک پنجره انجام می‌دهد.
+This is the starting point for users installing the custom PolyStrata integration. The GUI handles configuration without requiring users to compile C# or manually rewrite JSON paths.
 
-## در پروژه چه کاری انجام می‌دهد؟
+## How it fits into the project
 
-نصب‌کننده مسیر دادهٔ LM Studio و فایل GGUF را می‌گیرد، وجود ران‌تایم‌های لازم را بررسی می‌کند، payload شامل موتور و Python خصوصی را استخراج می‌کند و یک backend جداگانهٔ PolyStrata می‌سازد. نصب چندران‌تایمی Bonsai/LingLoop وظیفهٔ این EXE نیست.
+The wizard collects the LM Studio data directory and GGUF path, checks required runtimes, extracts its engine and private Python payload, and registers a separate PolyStrata backend. The original install.py provides the broader multi-runtime workflow.
 
-## با دانلود بسته چه فایل‌هایی دریافت می‌کنید؟
+## What the download includes
 
-`PolyStrata-LMStudio-Setup.exe`، آرشیو `Installer-source.zip` از منابع نصب‌کننده و `SHA256.txt` برای بررسی EXE. خود EXE مستقل است؛ فایل ZIP منبع برای اجرای آن لازم نیست.
+PolyStrata-LMStudio-Setup.exe, Installer-source.zip and SHA256.txt. The source ZIP is for inspection; it is not required beside the standalone EXE.
 
-فایل‌های کامل این بخش را از [دانلود ZIP کامل پروژه](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/download/v1.0.0-full/LMStudio-custom-runtimes-complete.zip) دریافت کنید. بعد از استخراج، پوشهٔ `app folder/` را باز کنید. [صفحهٔ Release و جزئیات نسخه](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/tag/v1.0.0-full).
+[Download the complete ZIP](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/download/v1.0.0-full/LMStudio-custom-runtimes-complete.zip) and extract `app folder/`. [Release details](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/tag/v1.0.0-full).
 
-## چگونه از این بخش استفاده کنیم؟
+## How to use it
 
-ZIP کامل را استخراج کنید، وارد app folder شوید و EXE را اجرا کنید. LM Studio، ران‌تایم CUDA 12 نسخهٔ 2.86.1، کتابخانه‌های CUDA 13 و مدل GGUF سازگار پیش‌نیازند. نصب واقعی مدل روی GPU در این محیط آزمایش نشده است.
+Extract the complete project ZIP and run the EXE here. LM Studio, CUDA 12 runtime 2.86.1, CUDA 13 vendor libraries and a compatible GGUF remain prerequisites. Actual model loading and GPU inference have not been tested in this environment.
 
-[برگشت به معرفی پروژه](../README.md) · [راهنمای نصب](../docs/INSTALL.md)
+[Project overview](../README.md) · [Installation guide](../docs/INSTALL.md)

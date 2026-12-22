@@ -1,9 +1,9 @@
-# دریافت فایل‌های `polystrata`
+# Download `polystrata`
 
-ابتدا [نقش این بخش و فایل‌های همراه آن](README.md) را بخوانید.
+Read the [component guide](README.md) to understand this folder’s role and dependencies.
 
-`strata-poly.exe` برای موتور متنی، `strata-vision.exe` به‌عنوان فایل همراه، `BUILD.json` برای مشخصات build و `profiles/qwen4exp-40x256.prof` برای پروفایل مدل. وجود فایل vision به معنی فعال بودن تصویر در این اتصال نیست؛ router فعلی قابلیت‌های vision/audio/video را غیرفعال اعلام می‌کند.
+strata-poly.exe, strata-vision.exe, BUILD.json and profiles/qwen4exp-40x256.prof. The supplied vision executable does not mean vision is enabled: the current router advertises text-only modalities.
 
-[دانلود ZIP کامل](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/download/v1.0.0-full/LMStudio-custom-runtimes-complete.zip) · [Release](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/tag/v1.0.0-full)
+[Complete project ZIP](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/download/v1.0.0-full/LMStudio-custom-runtimes-complete.zip) · [Release details](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/tag/v1.0.0-full)
 
-بعد از استخراج، فایل‌های همین بخش در `polystrata/` هستند.
+After extraction, open `polystrata/`. No Git LFS is needed.

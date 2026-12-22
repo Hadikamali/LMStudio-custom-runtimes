@@ -1,9 +1,9 @@
-# دریافت فایل‌های `prism`
+# Download `prism`
 
-ابتدا [نقش این بخش و فایل‌های همراه آن](README.md) را بخوانید.
+Read the [component guide](README.md) to understand this folder’s role and dependencies.
 
-سرور `llama-server.exe`، کتابخانه‌هایی مانند `ggml-cuda.dll` و `llama.dll`، و ابزارهای همراه مانند `llama-cli.exe` و `llama-quantize.exe`. همهٔ این ابزارها برای اجرای مسیر سرور فراخوانی نمی‌شوند؛ بخشی از bundle همراه‌اند.
+llama-server.exe, engine libraries including ggml-cuda.dll and llama.dll, and companion tools such as llama-cli.exe and llama-quantize.exe. The router does not invoke every bundled utility.
 
-[دانلود ZIP کامل](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/download/v1.0.0-full/LMStudio-custom-runtimes-complete.zip) · [Release](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/tag/v1.0.0-full)
+[Complete project ZIP](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/download/v1.0.0-full/LMStudio-custom-runtimes-complete.zip) · [Release details](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/tag/v1.0.0-full)
 
-بعد از استخراج، فایل‌های همین بخش در `prism/` هستند.
+After extraction, open `prism/`. No Git LFS is needed.

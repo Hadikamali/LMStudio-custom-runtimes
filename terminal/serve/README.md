@@ -1,13 +1,13 @@
-# سرور API و اتصال به موتور
+# HTTP API and engine adapters
 
-## نقش این پوشه در پروژه
+## Role in this project
 
-serve.server ورودی HTTP را می‌پذیرد، تنظیمات مدل را بارگذاری می‌کند و درخواست تولید را به backend موتور می‌رساند. router.py در این پروژه آن را با --engine strata و config مخصوص اجرای جاری راه‌اندازی می‌کند. پس از آن router سازگاری پاسخ‌های /props و /health با LM Studio را فراهم می‌کند.
+serve.server accepts HTTP requests, loads model configuration and forwards generation to the configured backend. This adapter launches it with --engine strata. router.py then adapts /props and /health for LM Studio.
 
-## بستهٔ دانلودشده چه چیزی به این بخش اضافه می‌کند؟
+## What you get from the release
 
-کد server.py، ماژول‌های adapter و سرویس، قالب گفت‌وگو و فایل‌های کمکی را دریافت می‌کنید. این بخش به فایل‌های موتور polystrata و بسته‌های site-packages وابسته است و به‌تنهایی یک مدل آمادهٔ اجرا نیست.
+The release supplies server.py, supporting service and adapter modules, chat templates and companion files. This layer also needs the native engine and matching Python dependencies.
 
-برای دریافت، [ZIP کامل پروژه](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/download/v1.0.0-full/LMStudio-custom-runtimes-complete.zip) را استخراج و مسیر `terminal/serve/` را باز کنید. ساختار پوشه‌ها را حفظ کنید تا مسیرهای نسبی منابع و داده‌ها به هم نخورد.
+[Download the complete ZIP](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/download/v1.0.0-full/LMStudio-custom-runtimes-complete.zip) and extract `terminal/serve/`. Preserve the directory structure so relative source and data paths remain valid.
 
-[توضیح بخش والد](../README.md)
+[Parent component guide](../README.md) · [Release details](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/tag/v1.0.0-full)

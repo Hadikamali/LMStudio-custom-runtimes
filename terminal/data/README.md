@@ -1,13 +1,13 @@
-# داده‌های کمکی کنترل و ارزیابی
+# Supporting model and evaluation data
 
-## نقش این پوشه در پروژه
+## Role in this project
 
-این پوشه به جای کد API، داده‌های موردنیاز بخش‌های دیگر را نگه می‌دارد: اثرانگشت GGUF، فهرست تنظیمات، پروفایل‌های expert، واژگان draft و مجموعه‌های بررسی کیفیت. هر فایل توسط مصرف‌کنندهٔ مربوط به خودش خوانده می‌شود و همهٔ آن‌ها در مسیر Qwen4 این پروژه استفاده نمی‌شوند.
+This directory stores data consumed by other modules: GGUF fingerprints, settings metadata, expert profiles, draft vocabularies and quality-evaluation resources. Different consumers use different files; not every asset participates in this Qwen4 route.
 
-## بستهٔ دانلودشده چه چیزی به این بخش اضافه می‌کند؟
+## What you get from the release
 
-فایل‌هایی مانند gguf_fingerprints.json، settings-register.json، draft_vocab*.bin و expert-profile* به همراه زیرپوشه‌های داده را دریافت می‌کنید. فایل‌های bin دادهٔ کمکی‌اند و وزن کامل مدل نیستند.
+The release includes gguf_fingerprints.json, settings-register.json, draft_vocab*.bin, expert-profile* and supporting datasets. These binary resources are not complete model weights.
 
-برای دریافت، [ZIP کامل پروژه](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/download/v1.0.0-full/LMStudio-custom-runtimes-complete.zip) را استخراج و مسیر `terminal/data/` را باز کنید. ساختار پوشه‌ها را حفظ کنید تا مسیرهای نسبی منابع و داده‌ها به هم نخورد.
+[Download the complete ZIP](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/download/v1.0.0-full/LMStudio-custom-runtimes-complete.zip) and extract `terminal/data/`. Preserve the directory structure so relative source and data paths remain valid.
 
-[توضیح بخش والد](../README.md)
+[Parent component guide](../README.md) · [Release details](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/tag/v1.0.0-full)

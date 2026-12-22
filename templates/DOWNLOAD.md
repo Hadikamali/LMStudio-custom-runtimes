@@ -1,9 +1,9 @@
-# دریافت فایل‌های `templates`
+# Download `templates`
 
-ابتدا [نقش این بخش و فایل‌های همراه آن](README.md) را بخوانید.
+Read the [component guide](README.md) to understand this folder’s role and dependencies.
 
-چهار زیرپوشهٔ الگو، هرکدام با `backend-manifest.json`، `display-data.json` و `engine-protocol.json`. فایل‌های موتور و launcher.json نهایی هنگام نصب از منابع و مسیرهای واقعی ساخته می‌شوند.
+Four template directories, each containing backend-manifest.json, display-data.json and engine-protocol.json. Executables and the final launcher configuration are supplied during installation.
 
-[دانلود ZIP کامل](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/download/v1.0.0-full/LMStudio-custom-runtimes-complete.zip) · [Release](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/tag/v1.0.0-full)
+[Complete project ZIP](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/download/v1.0.0-full/LMStudio-custom-runtimes-complete.zip) · [Release details](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/tag/v1.0.0-full)
 
-بعد از استخراج، فایل‌های همین بخش در `templates/` هستند.
+After extraction, open `templates/`. No Git LFS is needed.

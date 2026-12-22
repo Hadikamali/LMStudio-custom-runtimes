@@ -1,9 +1,9 @@
-# دریافت فایل‌های `full-project`
+# Download `full-project`
 
-ابتدا [نقش این بخش و فایل‌های همراه آن](README.md) را بخوانید.
+Read the [component guide](README.md) to understand this folder’s role and dependencies.
 
-فایل `LMStudio-custom-runtimes-complete.zip` با حجم 832,166,036 بایت؛ شامل app folder، موتورهای prism/lingloop/polystrata، توکنایزر، وابستگی‌ها، منابع و فایل‌های تنظیمات. وزن مدل‌های GGUF و برنامهٔ LM Studio در آن قرار ندارند.
+LMStudio-custom-runtimes-complete.zip: 832,166,036 bytes, containing the installer, engine folders, tokenizer, dependencies, source and configuration. LM Studio itself and GGUF model weights are not included.
 
-[دانلود ZIP کامل](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/download/v1.0.0-full/LMStudio-custom-runtimes-complete.zip) · [Release](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/tag/v1.0.0-full)
+[Complete project ZIP](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/download/v1.0.0-full/LMStudio-custom-runtimes-complete.zip) · [Release details](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/tag/v1.0.0-full)
 
-بعد از استخراج، فایل‌های همین بخش در `full-project/` هستند.
+After extraction, open `full-project/`. No Git LFS is needed.

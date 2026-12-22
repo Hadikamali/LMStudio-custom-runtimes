@@ -1,9 +1,9 @@
-# دریافت فایل‌های `qwen4-pack`
+# Download `qwen4-pack`
 
-ابتدا [نقش این بخش و فایل‌های همراه آن](README.md) را بخوانید.
+Read the [component guide](README.md) to understand this folder’s role and dependencies.
 
-زیرپوشهٔ `tokenizer/` شامل `tokenizer.json`، `vocab.json`، `merges.txt`، `token_type.json` و `chat_template.jinja`. این فایل‌ها وزن‌های مدل نیستند و جای GGUF را نمی‌گیرند.
+tokenizer/tokenizer.json, vocab.json, merges.txt, token_type.json and chat_template.jinja. These assets complement a compatible GGUF; they do not replace it.
 
-[دانلود ZIP کامل](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/download/v1.0.0-full/LMStudio-custom-runtimes-complete.zip) · [Release](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/tag/v1.0.0-full)
+[Complete project ZIP](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/download/v1.0.0-full/LMStudio-custom-runtimes-complete.zip) · [Release details](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/tag/v1.0.0-full)
 
-بعد از استخراج، فایل‌های همین بخش در `qwen4-pack/` هستند.
+After extraction, open `qwen4-pack/`. No Git LFS is needed.

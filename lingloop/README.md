@@ -1,21 +1,21 @@
-# موتور مستقل LingLoop
+# LingLoop CPU server
 
-## این بخش چیست؟
+## What is this component?
 
-این پوشه سرور LingLoop را نگه می‌دارد؛ در بستهٔ فعلی این مسیر برای اجرای CPU در نظر گرفته شده است.
+This is the supplied standalone LingLoop server. The bundle configures this route for CPU execution.
 
-## در پروژه چه کاری انجام می‌دهد؟
+## How it fits into the project
 
-نصب‌کنندهٔ اصلی install.py مسیر مدل LingLoop را از کاربر می‌گیرد و آدرس llama-server.exe را در engines.json ذخیره می‌کند. router.py در حالت lingloop یا پس از تطبیق مدل در حالت auto، این سرور را اجرا می‌کند. پیش از اجرا، --help سرور خوانده می‌شود تا گزینه‌های ناسازگار LM Studio حذف شوند.
+The original install.py records the selected LingLoop GGUF and this directory’s llama-server.exe in engines.json. The router selects it explicitly in lingloop mode or by model-path matching in auto mode. Before launch, it reads the server’s --help output and removes unsupported LM Studio arguments.
 
-## با دانلود بسته چه فایل‌هایی دریافت می‌کنید؟
+## What the download includes
 
-فایل بومی `llama-server.exe` متعلق به همین موتور. فایل مدل GGUF داخل این پوشه یا Release نیست و باید جداگانه تهیه شود.
+The native llama-server.exe. Model weights are separate and are not included in the release.
 
-فایل‌های کامل این بخش را از [دانلود ZIP کامل پروژه](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/download/v1.0.0-full/LMStudio-custom-runtimes-complete.zip) دریافت کنید. بعد از استخراج، پوشهٔ `lingloop/` را باز کنید. [صفحهٔ Release و جزئیات نسخه](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/tag/v1.0.0-full).
+[Download the complete ZIP](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/download/v1.0.0-full/LMStudio-custom-runtimes-complete.zip) and extract `lingloop/`. [Release details](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/tag/v1.0.0-full).
 
-## چگونه از این بخش استفاده کنیم؟
+## How to use it
 
-این بخش مربوط به نصب چندران‌تایمی install.py است. نصب‌کنندهٔ گرافیکی فعلی فقط PolyStrata را ثبت می‌کند و LingLoop را خودکار نصب نمی‌کند.
+Use the original multi-runtime installation workflow for this route. The current graphical installer registers PolyStrata only; it does not install LingLoop automatically.
 
-[برگشت به معرفی پروژه](../README.md) · [راهنمای نصب](../docs/INSTALL.md)
+[Project overview](../README.md) · [Installation guide](../docs/INSTALL.md)

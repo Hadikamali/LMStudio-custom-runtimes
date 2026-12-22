@@ -1,21 +1,21 @@
-# موتور اجرای PolyStrata
+# PolyStrata native inference engine
 
-## این بخش چیست؟
+## What is this component?
 
-این پوشه بخش بومیِ اجرای مدل است. محاسبات مدل در فایل اجرایی این پوشه انجام می‌شود؛ کد پایتون در terminal واسط راه‌اندازی و ارتباط با آن است.
+This directory contains the native programs that perform model inference. The Python server in terminal supplies the API and process-management layer around this engine.
 
-## در پروژه چه کاری انجام می‌دهد؟
+## How it fits into the project
 
-وقتی router.py مسیر polystrata را انتخاب می‌کند، تنظیمات polystrata-base.json را برای مدل انتخاب‌شده می‌سازد و سرور terminal/serve را اجرا می‌کند. سرور، مسیر strata-poly.exe، توکنایزر و پروفایل expert را از همین تنظیمات دریافت می‌کند. مسیر کتابخانه‌های CUDA 13 هم هنگام نصب اصلاح می‌شود.
+When router.py selects the polystrata route, it builds a run configuration from polystrata-base.json and starts terminal/serve.server. That configuration identifies strata-poly.exe, the tokenizer, the expert profile and the CUDA 13 library directory. Installation rewrites these paths for the destination PC.
 
-## با دانلود بسته چه فایل‌هایی دریافت می‌کنید؟
+## What the download includes
 
-`strata-poly.exe` برای موتور متنی، `strata-vision.exe` به‌عنوان فایل همراه، `BUILD.json` برای مشخصات build و `profiles/qwen4exp-40x256.prof` برای پروفایل مدل. وجود فایل vision به معنی فعال بودن تصویر در این اتصال نیست؛ router فعلی قابلیت‌های vision/audio/video را غیرفعال اعلام می‌کند.
+strata-poly.exe, strata-vision.exe, BUILD.json and profiles/qwen4exp-40x256.prof. The supplied vision executable does not mean vision is enabled: the current router advertises text-only modalities.
 
-فایل‌های کامل این بخش را از [دانلود ZIP کامل پروژه](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/download/v1.0.0-full/LMStudio-custom-runtimes-complete.zip) دریافت کنید. بعد از استخراج، پوشهٔ `polystrata/` را باز کنید. [صفحهٔ Release و جزئیات نسخه](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/tag/v1.0.0-full).
+[Download the complete ZIP](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/download/v1.0.0-full/LMStudio-custom-runtimes-complete.zip) and extract `polystrata/`. [Release details](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/tag/v1.0.0-full).
 
-## چگونه از این بخش استفاده کنیم؟
+## How to use it
 
-برای استفادهٔ معمول نصب‌کننده را اجرا کنید تا مسیرها را تنظیم کند. صرفاً کپی کردن EXE بدون terminal، توکنایزر و کتابخانه‌های CUDA برای این اتصال کافی نیست.
+Use the installer to configure the engine. Copying the EXE alone omits the server, tokenizer and CUDA dependencies needed by this integration.
 
-[برگشت به معرفی پروژه](../README.md) · [راهنمای نصب](../docs/INSTALL.md)
+[Project overview](../README.md) · [Installation guide](../docs/INSTALL.md)

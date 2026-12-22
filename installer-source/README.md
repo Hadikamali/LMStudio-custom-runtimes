@@ -1,21 +1,21 @@
-# کد ساخت و رفتار نصب‌کننده
+# Installer implementation and build scripts
 
-## این بخش چیست؟
+## What is this component?
 
-این پوشه برای توسعه‌دهنده‌ای است که می‌خواهد ببیند EXE چه می‌کند یا نصب‌کننده را دوباره بسازد. برنامهٔ گرافیکی و مرحلهٔ تنظیم backend در فایل‌های جداگانه پیاده‌سازی شده‌اند.
+These sources explain how the standalone EXE is built and how it changes the destination configuration. The GUI and backend-registration steps are separate.
 
-## در پروژه چه کاری انجام می‌دهد؟
+## How it fits into the project
 
-Setup.cs رابط Windows Forms و استخراج payload را انجام می‌دهد؛ setup.py مسیرها و وابستگی‌ها را بررسی و backend را ابتدا در پوشهٔ موقت ثبت می‌کند. build.py فایل‌های bundle را جمع می‌کند، embed.py Python خصوصی را آماده می‌کند و pack.py آرشیوی را می‌سازد که داخل EXE قرار می‌گیرد.
+Setup.cs implements Windows Forms and payload extraction. setup.py validates dependencies and registers the backend through a staging directory. build.py gathers the bundle, embed.py configures private Python, and pack.py creates the embedded payload archive.
 
-## با دانلود بسته چه فایل‌هایی دریافت می‌کنید؟
+## What the download includes
 
-فایل‌های `Setup.cs`، `setup.py`، `build.py`، `embed.py`، `pack.py` و `BUILD-NOTES.md`. موتورهای اصلی ورودیِ build هستند و باید از پوشه‌های دیگر بستهٔ کامل تهیه شوند.
+Setup.cs, setup.py, build.py, embed.py, pack.py and BUILD-NOTES.md. Native engine inputs must come from the other directories in the complete release.
 
-فایل‌های کامل این بخش را از [دانلود ZIP کامل پروژه](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/download/v1.0.0-full/LMStudio-custom-runtimes-complete.zip) دریافت کنید. بعد از استخراج، پوشهٔ `installer-source/` را باز کنید. [صفحهٔ Release و جزئیات نسخه](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/tag/v1.0.0-full).
+[Download the complete ZIP](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/download/v1.0.0-full/LMStudio-custom-runtimes-complete.zip) and extract `installer-source/`. [Release details](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/tag/v1.0.0-full).
 
-## چگونه از این بخش استفاده کنیم؟
+## How to use it
 
-ابتدا BUILD-NOTES.md را بخوانید. مسیرهای قدیمی داخل اسکریپت‌های build باید با محیط ساخت شما تطبیق داده شوند؛ این پوشه به‌تنهایی یک build قابل‌حمل و بدون ورودی خارجی نیست.
+Read BUILD-NOTES.md before building. The scripts retain original machine-specific paths that need adjustment; this directory alone is not a fully portable, self-contained build input.
 
-[برگشت به معرفی پروژه](../README.md) · [راهنمای نصب](../docs/INSTALL.md)
+[Project overview](../README.md) · [Installation guide](../docs/INSTALL.md)

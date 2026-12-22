@@ -1,21 +1,21 @@
-# راهنماهای نصب و دانلود
+# Installation and download documentation
 
-## این بخش چیست؟
+## What is this component?
 
-این پوشه اطلاعات مربوط به کل پروژه را نگه می‌دارد؛ توضیح نقش هر موتور در README همان پوشه است و مراحل مشترک نصب و دریافت بسته اینجا قرار دارند.
+These guides cover operations shared by the whole project. Component architecture belongs in each component’s README.
 
-## در پروژه چه کاری انجام می‌دهد؟
+## How it fits into the project
 
-INSTALL.md پیش‌نیازها، انتخاب مدل، محدودیت حافظه و حذف نصب را توضیح می‌دهد. DOWNLOADS.md مشخص می‌کند کدام فایل Release باید دانلود شود و چگونه checksum آن بررسی شود.
+INSTALL.md describes prerequisites, model selection, memory limits and removal. DOWNLOADS.md identifies the correct release asset and explains checksum verification.
 
-## با دانلود بسته چه فایل‌هایی دریافت می‌کنید؟
+## What the download includes
 
-راهنماهای موجود در زمان بسته‌بندی داخل ZIP کامل قرار دارند، اما نسخهٔ آنلاین این مخزن ممکن است اصلاحات جدیدتری داشته باشد. خود مستندات موتور یا مدل اجرایی اضافه نمی‌کنند.
+The complete ZIP includes the documentation snapshot packaged at release time. Online repository guides may contain newer corrections; these documents do not add engines or models.
 
-فایل‌های کامل این بخش را از [دانلود ZIP کامل پروژه](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/download/v1.0.0-full/LMStudio-custom-runtimes-complete.zip) دریافت کنید. بعد از استخراج، پوشهٔ `docs/` را باز کنید. [صفحهٔ Release و جزئیات نسخه](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/tag/v1.0.0-full).
+[Download the complete ZIP](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/download/v1.0.0-full/LMStudio-custom-runtimes-complete.zip) and extract `docs/`. [Release details](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/tag/v1.0.0-full).
 
-## چگونه از این بخش استفاده کنیم؟
+## How to use it
 
-برای شروع نصب، INSTALL.md را بخوانید؛ برای اطمینان از کامل بودن دانلود، دستور Get-FileHash در DOWNLOADS.md را اجرا کنید.
+Start with INSTALL.md for setup, and use the Get-FileHash command in DOWNLOADS.md to verify the archive.
 
-[برگشت به معرفی پروژه](../README.md) · [راهنمای نصب](../docs/INSTALL.md)
+[Project overview](../README.md) · [Installation guide](../docs/INSTALL.md)

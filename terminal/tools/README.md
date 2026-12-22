@@ -1,13 +1,13 @@
-# ابزارهای توسعه و بررسی موتور
+# Development, testing and diagnostic tools
 
-## نقش این پوشه در پروژه
+## Role in this project
 
-این پوشه مجموعه‌ای از اسکریپت‌ها و منابع کمکی برای آزمون، عیب‌یابی، آماده‌سازی داده و بررسی قابلیت‌های موتور است. برخی ابزارها به مدل‌ها، کامپایلر یا محیط خاص خود نیاز دارند. مسیر معمول LM Studio از router به serve.server می‌رود و همهٔ ابزارهای این پوشه را اجرا نمی‌کند.
+This directory groups scripts and sources for testing, diagnostics, data preparation and engine investigation. Some require specific models, compilers or environments. The normal request path runs from router.py to serve.server and does not invoke every utility.
 
-## بستهٔ دانلودشده چه چیزی به این بخش اضافه می‌کند؟
+## What you get from the release
 
-اسکریپت‌ها، منابع C/C++/CUDA، ابزارهای vision و webtest و داده‌های آزمایشی توزیع‌شده را دریافت می‌کنید. این مجموعه را به‌عنوان ابزار توسعه استفاده کنید؛ نصب بودن این فایل‌ها به‌تنهایی فعال بودن همهٔ قابلیت‌ها در adapter را نشان نمی‌دهد.
+The release supplies scripts, C/C++/CUDA sources, vision and webtest utilities and accompanying test data. Availability of a tool does not establish that its capability is enabled in this adapter.
 
-برای دریافت، [ZIP کامل پروژه](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/download/v1.0.0-full/LMStudio-custom-runtimes-complete.zip) را استخراج و مسیر `terminal/tools/` را باز کنید. ساختار پوشه‌ها را حفظ کنید تا مسیرهای نسبی منابع و داده‌ها به هم نخورد.
+[Download the complete ZIP](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/download/v1.0.0-full/LMStudio-custom-runtimes-complete.zip) and extract `terminal/tools/`. Preserve the directory structure so relative source and data paths remain valid.
 
-[توضیح بخش والد](../README.md)
+[Parent component guide](../README.md) · [Release details](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/tag/v1.0.0-full)

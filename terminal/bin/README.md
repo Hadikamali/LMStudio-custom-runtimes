@@ -1,13 +1,13 @@
-# فرمان‌های میان‌بر ترمینال
+# Terminal command entry points
 
-## نقش این پوشه در پروژه
+## Role in this project
 
-فایل‌های strata و strata.cmd ورودی‌های خط فرمانِ همراه این بسته‌اند؛ نسخهٔ cmd برای محیط ویندوز و فایل بدون پسوند برای شل در نظر گرفته شده است. این‌ها را از موتور محاسباتی strata-poly.exe تفکیک کنید: این پوشه محل launcherهای CLI است.
+strata and strata.cmd are command launchers distributed with the terminal layer. The .cmd entry point targets Windows; the extensionless file targets shell usage. These launchers are distinct from the native strata-poly.exe inference engine.
 
-## بستهٔ دانلودشده چه چیزی به این بخش اضافه می‌کند؟
+## What you get from the release
 
-دو entry point با نام strata و strata.cmd دریافت می‌کنید. برای استفاده، محیط Python و مسیرهای همان بسته باید آماده باشند؛ نصب‌کنندهٔ LM Studio برای اجرای مدل مستقیماً از این فرمان‌های میان‌بر استفاده نمی‌کند.
+The release supplies strata and strata.cmd. They need the matching Python environment and paths; the LM Studio router does not launch the model through these shortcuts.
 
-برای دریافت، [ZIP کامل پروژه](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/download/v1.0.0-full/LMStudio-custom-runtimes-complete.zip) را استخراج و مسیر `terminal/bin/` را باز کنید. ساختار پوشه‌ها را حفظ کنید تا مسیرهای نسبی منابع و داده‌ها به هم نخورد.
+[Download the complete ZIP](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/download/v1.0.0-full/LMStudio-custom-runtimes-complete.zip) and extract `terminal/bin/`. Preserve the directory structure so relative source and data paths remain valid.
 
-[توضیح بخش والد](../README.md)
+[Parent component guide](../README.md) · [Release details](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/tag/v1.0.0-full)

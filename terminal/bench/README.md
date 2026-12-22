@@ -1,13 +1,13 @@
-# بنچمارک و ورودی‌های مقایسه
+# Benchmarks and repeatable inputs
 
-## نقش این پوشه در پروژه
+## Role in this project
 
-این بخش داده‌ها و ابزارهای بنچمارک همراه سرور را نگه می‌دارد تا اجرای مدل با ورودی‌های مشخص بررسی شود. وجود آن در پروژه برای توسعه و مقایسهٔ رفتار مفید است، اما به معنی انجام بنچمارک روی سیستم کاربر یا تأیید عملکرد GPU توسط این پروژه نیست.
+This directory contains benchmark resources and supporting utilities, including prompt collections, manifests and example requests. It supports comparing behavior with defined inputs.
 
-## بستهٔ دانلودشده چه چیزی به این بخش اضافه می‌کند؟
+## What you get from the release
 
-منابع و داده‌های موجود در bench، از جمله مجموعه‌های prompt، manifest و درخواست‌های نمونه را دریافت می‌کنید. برای اجرای بنچمارک، ابتدا مدل و سرور قابل‌اجرا لازم است.
+The release supplies the benchmark sources and data. Running a benchmark still requires a working model and server; shipped benchmark files are not evidence that GPU performance was tested on your machine.
 
-برای دریافت، [ZIP کامل پروژه](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/download/v1.0.0-full/LMStudio-custom-runtimes-complete.zip) را استخراج و مسیر `terminal/bench/` را باز کنید. ساختار پوشه‌ها را حفظ کنید تا مسیرهای نسبی منابع و داده‌ها به هم نخورد.
+[Download the complete ZIP](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/download/v1.0.0-full/LMStudio-custom-runtimes-complete.zip) and extract `terminal/bench/`. Preserve the directory structure so relative source and data paths remain valid.
 
-[توضیح بخش والد](../README.md)
+[Parent component guide](../README.md) · [Release details](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/tag/v1.0.0-full)

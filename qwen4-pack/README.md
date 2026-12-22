@@ -1,21 +1,21 @@
-# بستهٔ توکنایزر Qwen4
+# Qwen4 tokenizer package
 
-## این بخش چیست؟
+## What is this component?
 
-مدل، متن خام را مستقیماً مصرف نمی‌کند؛ توکنایزر متن را به شناسهٔ توکن و قالب گفت‌وگو را به ورودی مناسب مدل تبدیل می‌کند. داده‌های مربوط به این مرحله در این پوشه نگهداری می‌شوند.
+This directory provides the tokenizer and chat formatting used to turn text messages into model input. It does not contain the model weights.
 
-## در پروژه چه کاری انجام می‌دهد؟
+## How it fits into the project
 
-کلید tokenizer در polystrata-base.json به qwen4-pack/tokenizer اشاره می‌کند. نصب‌کننده این مسیر را روی محل واقعی نصب تنظیم می‌کند تا سرور Python بتواند فایل‌های همان توکنایزر را بخواند.
+The tokenizer field in polystrata-base.json points to qwen4-pack/tokenizer. The installer updates that path, allowing the Python server to locate the matching vocabulary, merges and chat template.
 
-## با دانلود بسته چه فایل‌هایی دریافت می‌کنید؟
+## What the download includes
 
-زیرپوشهٔ `tokenizer/` شامل `tokenizer.json`، `vocab.json`، `merges.txt`، `token_type.json` و `chat_template.jinja`. این فایل‌ها وزن‌های مدل نیستند و جای GGUF را نمی‌گیرند.
+tokenizer/tokenizer.json, vocab.json, merges.txt, token_type.json and chat_template.jinja. These assets complement a compatible GGUF; they do not replace it.
 
-فایل‌های کامل این بخش را از [دانلود ZIP کامل پروژه](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/download/v1.0.0-full/LMStudio-custom-runtimes-complete.zip) دریافت کنید. بعد از استخراج، پوشهٔ `qwen4-pack/` را باز کنید. [صفحهٔ Release و جزئیات نسخه](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/tag/v1.0.0-full).
+[Download the complete ZIP](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/download/v1.0.0-full/LMStudio-custom-runtimes-complete.zip) and extract `qwen4-pack/`. [Release details](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/tag/v1.0.0-full).
 
-## چگونه از این بخش استفاده کنیم؟
+## How to use it
 
-پوشهٔ tokenizer را با همین ساختار نگه دارید و همراه موتور، نسخهٔ سازگار مدل را انتخاب کنید. جایگزینی آن با توکنایزر مدلی دیگر می‌تواند ورودی و خروجی را ناسازگار کند.
+Preserve the tokenizer directory structure. Using an unrelated model’s tokenizer can make input formatting and generated text incompatible with the engine.
 
-[برگشت به معرفی پروژه](../README.md) · [راهنمای نصب](../docs/INSTALL.md)
+[Project overview](../README.md) · [Installation guide](../docs/INSTALL.md)

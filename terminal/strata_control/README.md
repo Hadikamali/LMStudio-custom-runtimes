@@ -1,13 +1,13 @@
-# مدیریت مدل و محیط اجرا
+# Model lifecycle and runtime management
 
-## نقش این پوشه در پروژه
+## Role in this project
 
-این ماژول‌ها کارهایی مانند یافتن config و مدل، بررسی GPU و حافظه، آماده‌سازی فرایند، کنترل تنظیمات و چرخهٔ به‌روزرسانی را جدا از رابط چت نگه می‌دارند. برای مثال sysinfo.py به اطلاعات سیستم، profiles.py به پروفایل‌ها و runtime.py به اجرای runtime مربوط است.
+These modules separate model discovery, configuration, hardware checks, child-process preparation and update management from the chat interface. Examples include sysinfo.py, profiles.py and runtime.py.
 
-## بستهٔ دانلودشده چه چیزی به این بخش اضافه می‌کند؟
+## What you get from the release
 
-ماژول‌های Python مدیریت و داده‌های همراه مانند update_keys.json در بسته هستند. این پوشه ابزار مدیریتی است؛ هیچ تضمینی نمی‌دهد همهٔ backendهای upstream با اتصال سفارشی Qwen4 این پروژه فعال باشند.
+The release supplies the Python management modules and supporting data such as update_keys.json. Their presence does not mean every upstream backend is enabled by this custom Qwen4 integration.
 
-برای دریافت، [ZIP کامل پروژه](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/download/v1.0.0-full/LMStudio-custom-runtimes-complete.zip) را استخراج و مسیر `terminal/strata_control/` را باز کنید. ساختار پوشه‌ها را حفظ کنید تا مسیرهای نسبی منابع و داده‌ها به هم نخورد.
+[Download the complete ZIP](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/download/v1.0.0-full/LMStudio-custom-runtimes-complete.zip) and extract `terminal/strata_control/`. Preserve the directory structure so relative source and data paths remain valid.
 
-[توضیح بخش والد](../README.md)
+[Parent component guide](../README.md) · [Release details](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/tag/v1.0.0-full)

@@ -4,7 +4,7 @@
 
 A collection of supplied inference engines, LM Studio runtime templates and a Windows installer for the custom **PolyStrata / Qwen4** integration.
 
-[**Download complete project**](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/download/v1.0.0-full/LMStudio-custom-runtimes-complete.zip) · [**Release notes**](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/tag/v1.0.0-full) · [**Installation guide**](docs/INSTALL.md) · [فارسی](README.fa.md)
+[**Download complete project**](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/download/v1.0.0-full/LMStudio-custom-runtimes-complete.zip) · [**Release notes**](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/tag/v1.0.0-full) · [**Installation guide**](docs/INSTALL.md)
 
 > **Looking for the EXE?** Download the complete ZIP, extract it, and open `app folder/PolyStrata-LMStudio-Setup.exe`.
 

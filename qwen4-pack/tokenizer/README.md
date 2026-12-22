@@ -1,13 +1,13 @@
-# تبدیل متن و قالب گفت‌وگو
+# Text tokenization and chat formatting
 
-## نقش این پوشه در پروژه
+## Role in this project
 
-tokenizer.json و vocab.json داده‌های توکنایزر را فراهم می‌کنند؛ merges.txt به فرایند توکن‌بندی مربوط است و chat_template.jinja قالب پیام‌ها را نگه می‌دارد. سرور Python مسیر این پوشه را از config دریافت می‌کند.
+The server reads this directory through the tokenizer path in the run configuration. tokenizer.json and vocab.json describe tokenization data; merges.txt supports tokenization, and chat_template.jinja defines message formatting.
 
-## بستهٔ دانلودشده چه چیزی به این بخش اضافه می‌کند؟
+## What you get from the release
 
-فایل‌های tokenizer.json، vocab.json، merges.txt، token_type.json و chat_template.jinja را دریافت می‌کنید. این‌ها فایل‌های کمکی پردازش متن‌اند؛ مدل برای اجرا همچنان GGUF جداگانه لازم دارد.
+The release supplies tokenizer.json, vocab.json, merges.txt, token_type.json and chat_template.jinja. A compatible GGUF model is still required.
 
-برای دریافت، [ZIP کامل پروژه](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/download/v1.0.0-full/LMStudio-custom-runtimes-complete.zip) را استخراج و مسیر `qwen4-pack/tokenizer/` را باز کنید. ساختار پوشه‌ها را حفظ کنید تا مسیرهای نسبی منابع و داده‌ها به هم نخورد.
+[Download the complete ZIP](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/download/v1.0.0-full/LMStudio-custom-runtimes-complete.zip) and extract `qwen4-pack/tokenizer/`. Preserve the directory structure so relative source and data paths remain valid.
 
-[توضیح بخش والد](../README.md)
+[Parent component guide](../README.md) · [Release details](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/tag/v1.0.0-full)

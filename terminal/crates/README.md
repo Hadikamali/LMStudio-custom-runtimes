@@ -1,13 +1,13 @@
-# ابزارهای کمکی Rust
+# Rust helper sources
 
-## نقش این پوشه در پروژه
+## Role in this project
 
-این بخش کد ابزار Rust با نام strata-gguf-preflight را دارد. preflight به بررسی فایل GGUF پیش از ورود به اجرای اصلی مربوط است. این کد از سرور Python و موتور C++ جدا نگهداری می‌شود.
+The strata-gguf-preflight crate contains Rust sources for GGUF preflight checks before main execution. It is separate from the Python API and native inference engine.
 
-## بستهٔ دانلودشده چه چیزی به این بخش اضافه می‌کند؟
+## What you get from the release
 
-پوشهٔ منبع strata-gguf-preflight را دریافت می‌کنید. وجود سورس Rust به معنی آماده بودن فایل اجرایی آن برای همهٔ سیستم‌ها نیست؛ برای تغییر یا ساخت این ابزار باید فرایند build همان crate را دنبال کنید.
+The release supplies the crate source directory. Source availability does not imply a ready-built executable for every system; follow the crate’s own build requirements when changing it.
 
-برای دریافت، [ZIP کامل پروژه](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/download/v1.0.0-full/LMStudio-custom-runtimes-complete.zip) را استخراج و مسیر `terminal/crates/` را باز کنید. ساختار پوشه‌ها را حفظ کنید تا مسیرهای نسبی منابع و داده‌ها به هم نخورد.
+[Download the complete ZIP](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/download/v1.0.0-full/LMStudio-custom-runtimes-complete.zip) and extract `terminal/crates/`. Preserve the directory structure so relative source and data paths remain valid.
 
-[توضیح بخش والد](../README.md)
+[Parent component guide](../README.md) · [Release details](https://github.com/Hadikamali/LMStudio-custom-runtimes/releases/tag/v1.0.0-full)
