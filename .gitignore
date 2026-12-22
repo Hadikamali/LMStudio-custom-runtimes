@@ -21,3 +21,4 @@ launcher.json
 installation.json
 
 full-project/*.zip.*
+full-project/SHA256SUMS.txt
